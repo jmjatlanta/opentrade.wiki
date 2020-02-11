@@ -19,7 +19,7 @@
       * `peg` -
       * `pov` -
       * `smartroute` -
-      * `twap` -
+      * `twap` - Time Weighted Average Price
       * `vwap` - Volume Weighted Average Price
    * `fix` - Appears to provide an interface to FIX, and provide an implementation of a FIX source (reads from file). It is assumed this is for backtesting.
 * `store` - a place to store the db
