@@ -1,4 +1,4 @@
-### These are the root directories of a typical installation.
+### These are the directories of a typical installation.
 
 * `algos` - python algorithms, seems to include system trading logic for 2 example systems
 * `build` - a place for compiled objects and binaries
