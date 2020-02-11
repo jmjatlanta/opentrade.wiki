@@ -6,6 +6,19 @@
 * `logs` - a place for log files
 * `scripts` - various python scripts
 * `src` - c++ code for system
+   * `adapters` - interfaces to various brokers / data sources
+      * `bpipe` - Bloomberg
+      * `ctp` - ??
+      * `fix42` - Generic FIX 4.2
+      * `ib` - Interactive Brokers
+      * `thinktrader_pb` - ThinkTrader
+   * `algos` - Appears to be code for indicators to be used within systems
+      * `peg` -
+      * `pov` -
+      * `smartroute` -
+      * `twap` -
+      * `vwap` - Volume Weighted Average Price
+   * `fix` - Appears to provide an interface to FIX, and provide an implementation of a FIX source (reads from file). It is assumed this is for backtesting.
 * `store` - a place to store the db
 * `web` - stores the website html and .js
 
@@ -13,3 +26,4 @@
 
 * `./opentrade.conf` - the configuration file for the system
 * `./opentrade` - A symbolic link to the binary that starts the application
+* `./sim.conf` - Configures FIX simulator parameters (see `./src/fix`)
