@@ -6,6 +6,9 @@
 * `logs` - a place for log files
 * `scripts` - various python scripts
 * `src` - c++ code for system
+   * `3rd` - Third party utilities
+      * `simple_web_server` - A web server
+      * `simple_websocket_server` - A WebSocket server
    * `adapters` - interfaces to various brokers / data sources
       * `bpipe` - Bloomberg
       * `ctp` - ??
