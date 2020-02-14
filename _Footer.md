@@ -1,1 +1,1 @@
-This project is open source software. See LICENSE for details.
+This project is open source software. See [LICENSE](/jmjatlanta/opentrade/blob/master/LICENSE) for details.
