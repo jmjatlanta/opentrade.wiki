@@ -1,0 +1,1 @@
+This project is open source software. See LICENSE for details.
