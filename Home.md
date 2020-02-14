@@ -1,1 +1,1 @@
-Welcome to the official documentation wiki for OpenTrade. Please use the menu that appears on the right to navigate.
+Welcome to the unofficial documentation wiki for OpenTrade. Please use the menu that appears on the right to navigate.
